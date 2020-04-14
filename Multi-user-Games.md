@@ -3,6 +3,7 @@
 * Memory (can be played alone)
 * Nine Men's Morris
 * Set
+* Quarto
 * Cross the Road
 
 #### Card Games (hidden information)
@@ -14,7 +15,23 @@
 #### Card Games (hidden hands)
 * Dixit
 * Iota
+* Go Fish
 * Happy Families
 * Iota Families
 * Cribbage
 * Old Maid
+* Battle cards
+
+# Interactions
+#### User
+* Hold a hidden piece of information
+* Move a piece in a common area
+* Place a card/piece onto a common area
+* Exchange a card with another player
+* Request (a) card(s) from another player
+* Compare values on cards
+* Take turns
+
+#### App
+
+# Teacher Input
