@@ -1,4 +1,4 @@
-## Single-user Games
+## [Single-user Games](https://github.com/jazyx/vdvoyom/wiki/Single-user-Games)
 * Flashcards
 * Minimal pairs
 * A choose-your-own adventure
