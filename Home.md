@@ -3,7 +3,7 @@
 * Minimal pairs
 * A choose-your-own adventure
 * Idioms
-* Phonetics
+* Phonetics (match words with the same sounds)
 
 Fill-in-the-gap exercises
 * "Hangman" (Completing a picture)
