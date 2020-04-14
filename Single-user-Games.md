@@ -4,9 +4,10 @@
 * Drag and drop
 * Memory (may be multi-player)
 * "Hangman" (Completing a picture)
+* Multiple pictures, all the required letters (puzzle pieces)
+
 **May include inflections:**
 * Dragnagram
-* Multiple pictures, all the required letters (puzzle pieces)
 * Add missing letters correctly
 * Lingvist: type word correctly (with hints)
 ### Listening
