@@ -32,4 +32,4 @@ Fill-in-the-gap exercises
 * Cribbage
 * Old Maid
 
-## Role-playing Games
+## [Role-playing Games](https://github.com/jazyx/vdvoyom/wiki/Role-playing-Games)
