@@ -11,9 +11,25 @@ Fill-in-the-gap exercises
 * Cloze text
 * Dragnagram
 
-## Multi-player games
+## [Multi-user Games](https://github.com/jazyx/vdvoyom/wiki/Multi-user-Games)
+#### Board Games (all actions visible)
 * Memory (can be played alone)
-* [Alias](https://russkiy.fun/support/games/alias/)
-* [Lobster](https://lobster.now.sh/)
+* Nine Men's Morris
+* Set
+* Cross the Road
 
-## Board Games
+#### Card Games (hidden information)
+* [Alias](https://russkiy.fun/support/games/alias/)
+* [Lobster](https://lobster.now.sh/) / Twenty questions / Guess what?
+* Spy
+* Resistance
+
+#### Card Games (hidden hands)
+* Dixit
+* Iota
+* Happy Families
+* Iota Families
+* Cribbage
+* Old Maid
+
+## Role-playing Games
