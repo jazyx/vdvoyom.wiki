@@ -18,6 +18,7 @@
 * A choose-your-own adventure
 
 # Interactions
+#### User
 User sees a page with a picture, a text and possible an audio button. There is an action to perform:
 * Flip a card
 * Select an option
@@ -26,14 +27,14 @@ User sees a page with a picture, a text and possible an audio button. There is a
 * Type randomly
 * Type a word (with help)
 * Trace a path
-
-The app determines whether the action was appropriate and provides feedback.
-When the action is complete, a new page will appear.
-There may be some success tracking to establish an optimal order for page data.
-The same cues may be used in several Beginner Vocabulary games.
+#### App
+* The app determines whether the action was appropriate and provides feedback.
+* When the action is complete, a new page will appear.
+* There may be some success tracking to establish an optimal order for page data.
+* The same cues may be used in several Beginner Vocabulary games.
 
 # Teacher Input
-Users can play all activities on their own.
-The app can generate data for the teacher (and the user) to review later
-For complete beginners, the teacher can demonstrate how the activity works.
-A teacher can observe the user's on-screen actions while chatting via video or phone.
+* Users can play all activities on their own.
+* The app can generate data for the teacher (and the user) to review later
+* For complete beginners, the teacher can demonstrate how the activity works.
+* A teacher can observe the user's on-screen actions while chatting via video or phone.
