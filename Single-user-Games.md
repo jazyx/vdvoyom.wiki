@@ -16,7 +16,8 @@
 * Idioms (same activities as Beginner Vocabulary)
 * Cloze text
 * [Semantic differences](https://github.com/jazyx/vdvoyom/wiki/Semantic-Differences)
-* Phonetic similarities
+* [Phonetic similarities](https://github.com/jazyx/vdvoyom/wiki/Phonetic-Similarities)
+* fɔnɛtɪks (Scrabble game with IPA symbols and idiosyncratic spellings)
 * A choose-your-own adventure
 
 # Interactions
