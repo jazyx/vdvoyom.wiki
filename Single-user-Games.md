@@ -15,6 +15,8 @@
 ### Confirmed
 * Idioms (same activities as Beginner Vocabulary)
 * Cloze text
+* Semantic differences
+* Phonetic similarities
 * A choose-your-own adventure
 
 # Interactions
