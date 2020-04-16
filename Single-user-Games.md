@@ -15,7 +15,7 @@
 ### Confirmed
 * Idioms (same activities as Beginner Vocabulary)
 * Cloze text
-* Semantic differences
+* [Semantic differences](https://github.com/jazyx/vdvoyom/wiki/Semantic-Differences)
 * Phonetic similarities
 * A choose-your-own adventure
 
