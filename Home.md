@@ -18,6 +18,8 @@ Fill-in-the-gap exercises
 * Nine Men's Morris
 * Set
 * Cross the Road
+* Nim
+* Puzzles
 
 #### Card Games (hidden information)
 * [Alias](https://russkiy.fun/support/games/alias/)
