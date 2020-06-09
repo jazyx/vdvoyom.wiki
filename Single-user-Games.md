@@ -12,6 +12,11 @@
 * Lingvist: type word correctly (with hints)
 ### Listening
 * Minimal pairs
+
+### Thinking aloud
+* Nim
+* Puzzles
+
 ### Confirmed
 * Idioms (same activities as Beginner Vocabulary)
 * Cloze text
