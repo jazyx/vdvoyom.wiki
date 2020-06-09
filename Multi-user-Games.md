@@ -5,6 +5,7 @@
 * Set
 * Quarto
 * Cross the Road
+* Nim
 
 #### Card Games (hidden information)
 * [Alias](https://russkiy.fun/support/games/alias/)
