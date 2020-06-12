@@ -36,3 +36,6 @@ Fill-in-the-gap exercises
 * Old Maid
 
 ## [Role-playing Games](https://github.com/jazyx/vdvoyom/wiki/Role-playing-Games)
+
+## [Annotated texts](https://russkiy.fun/support/texts/)
+
