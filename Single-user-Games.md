@@ -9,7 +9,7 @@
 **May include inflections:**
 * Dragnagram
 * Add missing letters correctly
-* Lingvist: type word correctly (with hints)
+* Cloze: type word correctly (with hints)
 ### Listening
 * Minimal pairs
 
