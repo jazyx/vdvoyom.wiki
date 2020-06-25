@@ -3,7 +3,7 @@
 * Flashcards
 * Drag and drop
 * Memory (may be multi-player)
-* "Hangman" (Completing a picture)
+* Jigsaman ("hangman" with a picture where a piece is added for each wrong guess)
 * Multiple pictures, all the required letters (puzzle pieces)
 
 **May include inflections:**
