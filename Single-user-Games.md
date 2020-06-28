@@ -10,6 +10,8 @@
 * Dragnagram
 * Add missing letters correctly
 * Cloze: type word correctly (with hints)
+* Conjugémon: collectionez les tous !
+
 ### Listening
 * Minimal pairs
 
