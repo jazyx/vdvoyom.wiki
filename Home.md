@@ -18,7 +18,7 @@ Fill-in-the-gap exercises
 * Nine Men's Morris
 * Set
 * Cross the Road
-* Nim
+* [Nim](https://withkoji.com/~blackslate/nim)
 * Puzzles
 
 #### Card Games (hidden information)
