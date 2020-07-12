@@ -14,5 +14,6 @@ Intro:
   - Size instead of number
   - Top middle bottom
   - Left middle right
+  - Different 3 numbers up to 10, with obvious differences (1 4 9; 3 5 8; ...)
   
 
