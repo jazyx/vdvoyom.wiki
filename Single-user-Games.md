@@ -5,6 +5,7 @@
 * Memory (may be multi-player)
 * Jigsaman ("hangman" with a picture where a piece is added for each wrong guess)
 * Multiple pictures, all the required letters (puzzle pieces)
+* Categories: see a word, drag to the correct category (apple => fruit, transport, country, ...)
 
 **May include inflections:**
 * Dragnagram
