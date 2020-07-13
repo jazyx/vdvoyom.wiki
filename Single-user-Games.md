@@ -24,6 +24,7 @@
 * Idioms (same activities as Beginner Vocabulary)
 * Cloze text
 * [Semantic differences](https://github.com/jazyx/vdvoyom/wiki/Semantic-Differences)
+* Confusion: (there|their|they're; then|than; borrow|lend, and other words that need to be distinguished)
 * [Phonetic similarities](https://github.com/jazyx/vdvoyom/wiki/Phonetic-Similarities)
 * fɔnɛtɪks (Scrabble game with IPA symbols and idiosyncratic spellings)
 * A choose-your-own adventure
